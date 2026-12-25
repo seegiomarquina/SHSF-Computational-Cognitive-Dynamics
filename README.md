@@ -79,6 +79,4 @@ for academic review and potential publication.
 **Adittya Dhage**
 
 
-
-Research interests: Computational Cognitive Science,
-Data Science, Scientific Computing, and Mathematical Modelling.
+Unleash Thw Unlimit
